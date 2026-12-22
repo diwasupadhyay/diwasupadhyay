@@ -81,8 +81,9 @@ def header(name, narrow):
            ".eyes{transform-origin:0 -86px;animation:blink 4s infinite}@keyframes blink{94%,98%{transform:scaleY(1)}96%{transform:scaleY(.1)}}"
            ".star{animation:tw 3s ease-in-out infinite}@keyframes tw{50%{opacity:.15}}"
            ".blob{animation:drift 12s ease-in-out infinite}.b2{animation-delay:-4s}.b3{animation-delay:-8s}@keyframes drift{50%{transform:translate(30px,24px)}}"
-           ".role{animation:word 9s infinite}.r1{animation-delay:3s}.r2{animation-delay:6s}"
-           "@keyframes word{0%,30%{opacity:1}33%,97%{opacity:0}100%{opacity:1}}")
+           # step-end swaps the words outright; a cross-fade printed two on top of each other
+           ".role{animation:word 9s step-end infinite}.r1{animation-delay:3s}.r2{animation-delay:6s}"
+           "@keyframes word{0%{opacity:1}33.33%,100%{opacity:0}}")
     defs = (gradient("name", CYAN, BLUE, VIOLET, PINK, moving=True) + gradient("edge", CYAN, VIOLET, PINK)
             + gradient("fur", BLUE, VIOLET) + glow("g1", BLUE) + glow("g2", VIOLET) + glow("g3", CYAN))
     svg(name, w, h, "Diwas Upadhyay. Big Data engineering, full-stack development, AI and data pipelines. "
