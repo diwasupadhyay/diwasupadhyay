@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Diwas Upadhyay. I build small apps that do the boring part for you. Shipped: Quick Meeting Notes, LazySkip, Wingent." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">
+<style>
+
+.key { animation: press .5s ease-in-out both }
+.k0 { animation-delay: .3s } .k1 { animation-delay: .45s } .k2 { animation-delay: .6s }
+@keyframes press { 50% { transform: translateY(6px) } }
+.panel { animation: drop .6s cubic-bezier(.2,.9,.3,1.2) 1s both }
+@keyframes drop { from { opacity: 0; transform: translateY(-18px) } }
+.row { animation: show .4s ease-out both }
+.r0 { animation-delay: 1.5s } .r1 { animation-delay: 1.9s } .r2 { animation-delay: 2.3s }
+@keyframes show { from { opacity: 0 } }
+.caret { animation: blink 1.1s steps(1) infinite }
+@keyframes blink { 50% { opacity: 0 } }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+</style>
+<rect width="1200" height="440" rx="24" fill="#141417"/>
+<text x="56" y="126" font-size="64" font-weight="800" fill="#f5f5f7" letter-spacing="-1.5">Diwas Upadhyay</text><text x="56" y="186" font-size="32" font-weight="500" fill="#f5f5f7" >I build small apps that do</text><text x="56" y="230" font-size="32" font-weight="500" fill="#f5f5f7" >the boring part for you.</text><text x="56" y="284" font-size="20" font-weight="400" fill="#a1a1a8" >Final-year CS student, Big Data, at NIIT University</text><rect x="56" y="326" width="92" height="56" rx="12" fill="#47474f"/><g class="key k0"><rect x="56" y="320" width="92" height="56" rx="12" fill="#2a2a2f" stroke="#47474f"/><text x="102.0" y="356" font-size="22" font-weight="600" fill="#f5f5f7" text-anchor="middle">Ctrl</text></g><rect x="162" y="326" width="104" height="56" rx="12" fill="#47474f"/><g class="key k1"><rect x="162" y="320" width="104" height="56" rx="12" fill="#2a2a2f" stroke="#47474f"/><text x="214.0" y="356" font-size="22" font-weight="600" fill="#f5f5f7" text-anchor="middle">Shift</text></g><rect x="280" y="326" width="190" height="56" rx="12" fill="#47474f"/><g class="key k2"><rect x="280" y="320" width="190" height="56" rx="12" fill="#2a2a2f" stroke="#47474f"/><text x="375.0" y="356" font-size="22" font-weight="600" fill="#f5f5f7" text-anchor="middle">Space</text></g><g class="panel"><rect x="680" y="50" width="470" height="340" rx="20" fill="#1f1f23" stroke="#34343a"/><circle cx="708" cy="80" r="7" fill="#ff5f57"/><text x="915.0" y="87" font-size="19" font-weight="600" fill="#f5f5f7" text-anchor="middle">What I have shipped</text><g class="row r0"><rect x="696" y="112" width="438" height="60" rx="12" fill="#2a2a2f"/><text x="714" y="139" font-size="20" font-weight="600" fill="#f5f5f7" >Quick Meeting Notes</text><text x="714" y="161" font-size="16" font-weight="400" fill="#a1a1a8" >Windows and macOS</text></g><g class="row r1"><rect x="696" y="182" width="438" height="60" rx="12" fill="#2a2a2f"/><text x="714" y="209" font-size="20" font-weight="600" fill="#f5f5f7" >LazySkip</text><text x="714" y="231" font-size="16" font-weight="400" fill="#a1a1a8" >Chrome Web Store</text></g><g class="row r2"><rect x="696" y="252" width="438" height="60" rx="12" fill="#2a2a2f"/><text x="714" y="279" font-size="20" font-weight="600" fill="#f5f5f7" >Wingent</text><text x="714" y="301" font-size="16" font-weight="400" fill="#a1a1a8" >AI desktop agent</text></g><rect x="696" y="326" width="438" height="48" rx="12" fill="none" stroke="#ffd60a" stroke-width="2"/><rect class="caret" x="712" y="339" width="2.5" height="22" fill="#ffd60a"/><text x="722" y="357" font-size="18" font-weight="400" fill="#a1a1a8" >What should I build next?</text></g>
+</svg>
