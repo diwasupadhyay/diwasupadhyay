@@ -1,16 +1,15 @@
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/header-dark-narrow.svg">
-  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/header-light-narrow.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img src="assets/header-dark.svg" width="100%" alt="Diwas Upadhyay, Computer Science undergraduate specialising in Big Data. Open to internships and full-time roles.">
+  <source media="(max-width: 600px)" srcset="assets/header-narrow.svg">
+  <img src="assets/header.svg" width="100%" alt="Diwas Upadhyay: Big Data engineering, full-stack development, AI and data pipelines. Open to internships and full-time roles.">
 </picture>
 
 <p align="center">
-  <a href="https://diwas.tech"><img src="assets/button-portfolio.svg" width="176" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/diwasupadhyay"><img src="assets/button-linkedin.svg" width="176" alt="LinkedIn"></a>
-  <a href="mailto:diwasupadhyay15@gmail.com"><img src="assets/button-email.svg" width="176" alt="Email"></a>
+  <a href="https://diwas.tech"><img src="assets/button-portfolio.svg" width="180" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/diwasupadhyay"><img src="assets/button-linkedin.svg" width="180" alt="LinkedIn"></a>
+  <a href="mailto:diwasupadhyay15@gmail.com"><img src="assets/button-email.svg" width="180" alt="Email"></a>
 </p>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 <h2 align="center">About me</h2>
 
@@ -20,85 +19,91 @@ I'm a final-year B.Tech student in Computer Science and Engineering at NIIT Univ
 - **Certifications:** [Google Cloud Computing Foundations](https://www.skills.google/public_profiles/57c51b0f-478b-46ed-b6c9-29958fb0f078) and the JPMorgan Chase Software Engineering job simulation (Forage)
 - **Discord:** `diwasupadhyay`
 
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+
 <h2 align="center">Publication</h2>
 
-> **[Real-Time Anomaly Detection in IoT Networks Using Deep Learning Models and Large Language Models](https://ieeexplore.ieee.org/document/11613911)**
->
-> Utkarsh Singh, **Diwas**, Myra Bhateja, Rudransh Aggarwal, Amy Sony and Jetendra Joshi
->
-> 2026 IEEE International Conference on Signals and Systems (ICSigSys), Bali, Indonesia.
-> DOI: [10.1109/ICSigSys71160.2026.11613911](https://doi.org/10.1109/icsigsys71160.2026.11613911)
+<p align="center">
+  <a href="https://ieeexplore.ieee.org/document/11613911">
+    <picture>
+      <source media="(max-width: 600px)" srcset="assets/publication-narrow.svg">
+      <img src="assets/publication.svg" width="790" alt="Publication: Real-Time Anomaly Detection in IoT Networks Using Deep Learning Models and Large Language Models, IEEE ICSigSys 2026">
+    </picture>
+  </a>
+</p>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 <h2 align="center">Projects</h2>
 
-| Project | About | Built with |
-| :-- | :-- | :-- |
-| [**Quick Meeting Notes**](https://github.com/diwasupadhyay/Quick-Meeting-Notes) | Desktop notepad that files each note under your current calendar meeting | Tauri, Rust, Svelte |
-| [**LazySkip**](https://github.com/diwasupadhyay/LazySkip) | Chrome extension that skips intros and recaps on Netflix and Prime Video | JavaScript |
-| [**Wingent**](https://github.com/diwasupadhyay/Wingent) | Experimental AI agent that operates a Windows PC from a written goal | Python, FastAPI, React, Tauri |
-| [**Crop Price Predictor**](https://github.com/diwasupadhyay/test-crop-project-new) | Web app that forecasts crop market prices ([live](https://croppriceprediction.app)) | Random Forest, React, Node.js |
+<p align="center">
+  <a href="https://github.com/diwasupadhyay/Quick-Meeting-Notes"><img src="assets/card-meeting-notes.svg" width="390" alt="Quick Meeting Notes: desktop notepad that files notes under your current meeting"></a>
+  <a href="https://github.com/diwasupadhyay/LazySkip"><img src="assets/card-lazyskip.svg" width="390" alt="LazySkip: Chrome extension that skips intros and recaps"></a>
+  <a href="https://github.com/diwasupadhyay/Wingent"><img src="assets/card-wingent.svg" width="390" alt="Wingent: experimental AI agent for Windows"></a>
+  <a href="https://github.com/diwasupadhyay/test-crop-project-new"><img src="assets/card-crop-price.svg" width="390" alt="Crop Price Predictor: machine learning web app"></a>
+</p>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 <h2 align="center">Tech stack</h2>
 
 <p align="center"><b>Languages</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py" width="44" height="44" alt="Python" title="Python">
-  <img src="https://skillicons.dev/icons?i=java" width="44" height="44" alt="Java" title="Java">
-  <img src="https://skillicons.dev/icons?i=js" width="44" height="44" alt="JavaScript" title="JavaScript">
-  <img src="https://skillicons.dev/icons?i=ts" width="44" height="44" alt="TypeScript" title="TypeScript">
-  <img src="https://skillicons.dev/icons?i=rust" width="44" height="44" alt="Rust" title="Rust">
+  <img src="assets/tool-python.svg" height="46" alt="Python">
+  <img src="assets/tool-java.svg" height="46" alt="Java">
+  <img src="assets/tool-javascript.svg" height="46" alt="JavaScript">
+  <img src="assets/tool-typescript.svg" height="46" alt="TypeScript">
+  <img src="assets/tool-rust.svg" height="46" alt="Rust">
 </p>
 
 <p align="center"><b>Frontend and desktop</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react" width="44" height="44" alt="React" title="React">
-  <img src="https://skillicons.dev/icons?i=nextjs" width="44" height="44" alt="Next.js" title="Next.js">
-  <img src="https://skillicons.dev/icons?i=svelte" width="44" height="44" alt="Svelte" title="Svelte">
-  <img src="https://skillicons.dev/icons?i=tauri" width="44" height="44" alt="Tauri" title="Tauri">
-  <img src="https://skillicons.dev/icons?i=html" width="44" height="44" alt="HTML5" title="HTML5">
-  <img src="https://skillicons.dev/icons?i=css" width="44" height="44" alt="CSS3" title="CSS3">
-  <img src="https://skillicons.dev/icons?i=tailwind" width="44" height="44" alt="Tailwind CSS" title="Tailwind CSS">
+  <img src="assets/tool-react.svg" height="46" alt="React">
+  <img src="assets/tool-nextjs.svg" height="46" alt="Next.js">
+  <img src="assets/tool-svelte.svg" height="46" alt="Svelte">
+  <img src="assets/tool-tauri.svg" height="46" alt="Tauri">
+  <img src="assets/tool-html5.svg" height="46" alt="HTML5">
+  <img src="assets/tool-css3.svg" height="46" alt="CSS3">
+  <img src="assets/tool-tailwindcss.svg" height="46" alt="Tailwind CSS">
 </p>
 
 <p align="center"><b>Backend and databases</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs" width="44" height="44" alt="Node.js" title="Node.js">
-  <img src="https://skillicons.dev/icons?i=express" width="44" height="44" alt="Express.js" title="Express.js">
-  <img src="https://skillicons.dev/icons?i=fastapi" width="44" height="44" alt="FastAPI" title="FastAPI">
-  <img src="https://skillicons.dev/icons?i=mongodb" width="44" height="44" alt="MongoDB" title="MongoDB">
-  <img src="https://skillicons.dev/icons?i=mysql" width="44" height="44" alt="MySQL" title="MySQL">
+  <img src="assets/tool-nodejs.svg" height="46" alt="Node.js">
+  <img src="assets/tool-expressjs.svg" height="46" alt="Express.js">
+  <img src="assets/tool-fastapi.svg" height="46" alt="FastAPI">
+  <img src="assets/tool-mongodb.svg" height="46" alt="MongoDB">
+  <img src="assets/tool-mysql.svg" height="46" alt="MySQL">
 </p>
 
 <p align="center"><b>Big Data and ML</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=sklearn" width="44" height="44" alt="scikit-learn" title="scikit-learn">
+  <img src="assets/tool-apachespark.svg" height="46" alt="Apache Spark">
+  <img src="assets/tool-hadoop.svg" height="46" alt="Hadoop">
+  <img src="assets/tool-hive.svg" height="46" alt="Hive">
+  <img src="assets/tool-pandas.svg" height="46" alt="pandas">
+  <img src="assets/tool-numpy.svg" height="46" alt="NumPy">
+  <img src="assets/tool-scikitlearn.svg" height="46" alt="scikit-learn">
 </p>
-<p align="center">Apache Spark, Hadoop, Hive, pandas, NumPy</p>
 
 <p align="center"><b>DevOps and tools</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=docker" width="44" height="44" alt="Docker" title="Docker">
-  <img src="https://skillicons.dev/icons?i=kubernetes" width="44" height="44" alt="Kubernetes" title="Kubernetes">
-  <img src="https://skillicons.dev/icons?i=jenkins" width="44" height="44" alt="Jenkins" title="Jenkins">
-  <img src="https://skillicons.dev/icons?i=git" width="44" height="44" alt="Git" title="Git">
-  <img src="https://skillicons.dev/icons?i=github" width="44" height="44" alt="GitHub" title="GitHub">
-  <img src="https://skillicons.dev/icons?i=vscode" width="44" height="44" alt="VS Code" title="VS Code">
-  <img src="https://skillicons.dev/icons?i=postman" width="44" height="44" alt="Postman" title="Postman">
+  <img src="assets/tool-docker.svg" height="46" alt="Docker">
+  <img src="assets/tool-kubernetes.svg" height="46" alt="Kubernetes">
+  <img src="assets/tool-jenkins.svg" height="46" alt="Jenkins">
+  <img src="assets/tool-git.svg" height="46" alt="Git">
+  <img src="assets/tool-github.svg" height="46" alt="GitHub">
+  <img src="assets/tool-vscode.svg" height="46" alt="VS Code">
+  <img src="assets/tool-postman.svg" height="46" alt="Postman">
 </p>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 <h2 align="center">GitHub activity</h2>
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=diwasupadhyay&hide_current_streak=true&disable_animations=true&card_width=400&card_height=165&background=0a1628&border=1d3461&ring=60a5fa&fire=60a5fa&sideNums=e6f1ff&sideLabels=8892b0&dates=8892b0&stroke=1d3461">
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=diwasupadhyay&hide_current_streak=true&disable_animations=true&card_width=400&card_height=165&background=eef5ff&border=cfe0fa&ring=2563eb&fire=2563eb&sideNums=0a1628&sideLabels=4a5a7a&dates=4a5a7a&stroke=cfe0fa">
-  <img src="https://streak-stats.demolab.com/?user=diwasupadhyay&hide_current_streak=true&disable_animations=true&card_width=400&card_height=165&background=0a1628&border=1d3461&ring=60a5fa&fire=60a5fa&sideNums=e6f1ff&sideLabels=8892b0&dates=8892b0&stroke=1d3461" height="165" alt="Total contributions and longest streak">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=diwasupadhyay&layout=compact&langs_count=6&card_width=400&disable_animations=true&bg_color=0a1628&title_color=60a5fa&text_color=e6f1ff&border_color=1d3461">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=diwasupadhyay&layout=compact&langs_count=6&card_width=400&disable_animations=true&bg_color=eef5ff&title_color=2563eb&text_color=0a1628&border_color=cfe0fa">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=diwasupadhyay&layout=compact&langs_count=6&card_width=400&disable_animations=true&bg_color=0a1628&title_color=60a5fa&text_color=e6f1ff&border_color=1d3461" height="165" alt="Most used languages">
-</picture>
+<img src="https://streak-stats.demolab.com/?user=diwasupadhyay&hide_current_streak=true&disable_animations=true&card_width=400&card_height=165&background=0d1630&border=1d3461&ring=60a5fa&fire=60a5fa&sideNums=e6f1ff&sideLabels=8892b0&dates=8892b0&stroke=1d3461" height="165" alt="Total contributions and longest streak">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=diwasupadhyay&layout=compact&langs_count=6&card_width=400&disable_animations=true&bg_color=0d1630&title_color=60a5fa&text_color=e6f1ff&border_color=1d3461" height="165" alt="Most used languages">
 </p>
 
 <picture>
