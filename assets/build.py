@@ -144,14 +144,12 @@ for slug, kind, title, lines, tech in PROJECTS:
     svg(f"card-{slug}", 400, 220, f"{title}: {' '.join(lines)}. Built with {', '.join(tech)}.", body)
 
 TITLE = "Real-Time Anomaly Detection in IoT Networks Using Deep Learning Models and Large Language Models"
-body = (frame(400, 128) + icon("paper", 24, 40, 48)
-        + text(88, 45, "Real-Time Anomaly Detection in IoT", 15, INK, 700)
-        + text(88, 66, "Networks Using Deep Learning and LLMs", 15, INK, 700)
-        + text(88, 96, "IEEE ICSigSys 2026", 13, MUTE))
-svg("publication", 400, 128, f"Publication: {TITLE}. IEEE ICSigSys 2026.", body)
+body = (frame(400, 144) + icon("paper", 24, 48, 48)
+        + "".join(text(88, 40 + i * 21, s, 15, INK, 700) for i, s in enumerate(
+            ["Real-Time Anomaly Detection in IoT", "Networks Using Deep Learning Models", "and Large Language Models"]))
+        + text(88, 114, "IEEE ICSigSys 2026", 13, MUTE))
+svg("publication", 400, 144, f"Publication: {TITLE}. IEEE ICSigSys 2026.", body)
 
-header("header", False)
-header("header-narrow", True)
 for name, label in [("portfolio", "Portfolio"), ("linkedin", "LinkedIn"), ("email", "Email")]:
     # the empty margin around the button is the gap between buttons, so it survives wrapping
     svg(f"button-{name}", 180, 56, label, f'<rect x="8" y="7" width="164" height="42" rx="10" fill="{CARD}" stroke="{LINE}" stroke-width="1.5"/>'
