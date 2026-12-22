@@ -7,7 +7,7 @@
   <img src="assets/hero-dark.svg" width="100%" alt="Diwas Upadhyay. I build small apps that do the boring part for you.">
 </picture>
 </a>
-<br>
+<br><br>
 
 <p align="center">
   <a href="https://diwas.tech"><img src="https://img.shields.io/badge/Portfolio-diwas.tech-ffd60a?style=for-the-badge&labelColor=1f1f23" alt="Portfolio: diwas.tech"></a>
