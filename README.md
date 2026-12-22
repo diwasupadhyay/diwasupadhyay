@@ -31,9 +31,9 @@ I'm a final-year computer science student at NIIT University, specialising in Bi
 
 **Sit back. It skips the boring parts for you.** A Chrome extension for Netflix and Prime Video that skips intros and recaps, plays the next episode, and gets you through ads. It collects no data.
 
-<a href="https://chromewebstore.google.com/detail/lazyskip/ilaeamkehaknfolckfppekhiokfogjmj">
-  <img src="assets/lazyskip.png" width="100%" alt="The LazySkip popup with switches for intros, recaps, next episode and ads">
-</a>
+<p align="center">
+  <a href="https://chromewebstore.google.com/detail/lazyskip/ilaeamkehaknfolckfppekhiokfogjmj"><img src="assets/lazyskip.png" width="300" alt="The LazySkip popup with switches for intros, recaps, next episode and ads"></a>
+</p>
 
 [**Add to Chrome**](https://chromewebstore.google.com/detail/lazyskip/ilaeamkehaknfolckfppekhiokfogjmj) &nbsp; [Code](https://github.com/diwasupadhyay/LazySkip)
 
@@ -65,9 +65,9 @@ My research paper, *Real-Time Anomaly Detection in IoT Networks Using Deep Learn
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,tauri,svelte,ts,js,python,java,react,nextjs,tailwind,nodejs,express,fastapi,mongodb,mysql,sklearn,docker,kubernetes,jenkins,git&perline=10&theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust,tauri,svelte,ts,js,python,java,react,nextjs,tailwind,nodejs,express,fastapi,mongodb,mysql,sklearn,docker,kubernetes,jenkins,git&perline=10&theme=light">
-  <img src="https://skillicons.dev/icons?i=rust,tauri,svelte,ts,js,python,java,react,nextjs,tailwind,nodejs,express,fastapi,mongodb,mysql,sklearn,docker,kubernetes,jenkins,git&perline=10&theme=dark" width="520" alt="Rust, Tauri, Svelte, TypeScript, JavaScript, Python, Java, React, Next.js, Tailwind CSS, Node.js, Express, FastAPI, MongoDB, MySQL, scikit-learn, Docker, Kubernetes, Jenkins, Git">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust%2Ctauri%2Csvelte%2Cts%2Cjs%2Cpython%2Cjava%2Creact%2Cnextjs%2Ctailwind%2Cnodejs%2Cexpress%2Cfastapi%2Cmongodb%2Cmysql%2Csklearn%2Cdocker%2Ckubernetes%2Cjenkins%2Cgit&perline=10&theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust%2Ctauri%2Csvelte%2Cts%2Cjs%2Cpython%2Cjava%2Creact%2Cnextjs%2Ctailwind%2Cnodejs%2Cexpress%2Cfastapi%2Cmongodb%2Cmysql%2Csklearn%2Cdocker%2Ckubernetes%2Cjenkins%2Cgit&perline=10&theme=light">
+  <img src="https://skillicons.dev/icons?i=rust%2Ctauri%2Csvelte%2Cts%2Cjs%2Cpython%2Cjava%2Creact%2Cnextjs%2Ctailwind%2Cnodejs%2Cexpress%2Cfastapi%2Cmongodb%2Cmysql%2Csklearn%2Cdocker%2Ckubernetes%2Cjenkins%2Cgit&perline=10&theme=dark" width="520" alt="Rust, Tauri, Svelte, TypeScript, JavaScript, Python, Java, React, Next.js, Tailwind CSS, Node.js, Express, FastAPI, MongoDB, MySQL, scikit-learn, Docker, Kubernetes, Jenkins, Git">
 </picture>
 </p>
 
@@ -77,9 +77,9 @@ My research paper, *Real-Time Anomaly Detection in IoT Networks Using Deep Learn
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=diwasupadhyay&hide_current_streak=true&hide_border=true&card_width=400&background=141417&ring=ffd60a&fire=ffd60a&sideNums=f5f5f7&sideLabels=a1a1a8&dates=a1a1a8&stroke=34343a">
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=diwasupadhyay&hide_current_streak=true&hide_border=true&card_width=400&background=f4f4f6&ring=8a6d00&fire=8a6d00&sideNums=17171a&sideLabels=5f5f68&dates=5f5f68&stroke=dcdce2">
-  <img src="https://streak-stats.demolab.com/?user=diwasupadhyay&hide_current_streak=true&hide_border=true&card_width=400&background=141417&ring=ffd60a&fire=ffd60a&sideNums=f5f5f7&sideLabels=a1a1a8&dates=a1a1a8&stroke=34343a" width="400" alt="Total contributions and longest streak">
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=diwasupadhyay&hide_current_streak=true&disable_animations=true&hide_border=true&card_width=400&background=141417&ring=ffd60a&fire=ffd60a&sideNums=f5f5f7&sideLabels=a1a1a8&dates=a1a1a8&stroke=34343a">
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=diwasupadhyay&hide_current_streak=true&disable_animations=true&hide_border=true&card_width=400&background=f4f4f6&ring=8a6d00&fire=8a6d00&sideNums=17171a&sideLabels=5f5f68&dates=5f5f68&stroke=dcdce2">
+  <img src="https://streak-stats.demolab.com/?user=diwasupadhyay&hide_current_streak=true&disable_animations=true&hide_border=true&card_width=400&background=141417&ring=ffd60a&fire=ffd60a&sideNums=f5f5f7&sideLabels=a1a1a8&dates=a1a1a8&stroke=34343a" width="400" alt="Total contributions and longest streak">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=diwasupadhyay&layout=compact&langs_count=6&hide_border=true&disable_animations=true&bg_color=141417&title_color=ffd60a&text_color=f5f5f7&card_width=400">

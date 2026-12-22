@@ -4,11 +4,11 @@
 .key { animation: press .5s ease-in-out both }
 .k0 { animation-delay: .3s } .k1 { animation-delay: .45s } .k2 { animation-delay: .6s }
 @keyframes press { 50% { transform: translateY(6px) } }
-.panel { animation: drop .6s cubic-bezier(.2,.9,.3,1.2) 1s both }
-@keyframes drop { from { opacity: 0; transform: translateY(-18px) } }
-.row { animation: show .4s ease-out both }
-.r0 { animation-delay: 1.5s } .r1 { animation-delay: 1.9s } .r2 { animation-delay: 2.3s }
-@keyframes show { from { opacity: 0 } }
+.panel { animation: drop .6s cubic-bezier(.2,.9,.3,1.2) .9s }
+@keyframes drop { 40% { transform: translateY(-12px) } }
+.row { animation: nudge .5s ease-out }
+.r0 { animation-delay: 1.3s } .r1 { animation-delay: 1.5s } .r2 { animation-delay: 1.7s }
+@keyframes nudge { 50% { transform: translateX(8px) } }
 .caret { animation: blink 1.1s steps(1) infinite }
 @keyframes blink { 50% { opacity: 0 } }
 
