@@ -12,14 +12,13 @@
   <a href="mailto:diwasupadhyay15@gmail.com"><img src="assets/button-email.svg" width="176" alt="Email"></a>
 </p>
 
-<p align="center"><sub>Discord: <code>diwasupadhyay</code></sub></p>
-
 <h2 align="center">About me</h2>
 
 I'm a final-year B.Tech student in Computer Science and Engineering at NIIT University (2023 to 2027), specialising in Big Data. I'm curious about how large systems are built, and I enjoy working across the stack, from backend APIs and datasets to the screens people use. I care about readable code, systems that scale, and learning something new with every project.
 
 - **Leadership:** Design Head for ingeNUity 2026, the NIIT University fest
 - **Certifications:** [Google Cloud Computing Foundations](https://www.skills.google/public_profiles/57c51b0f-478b-46ed-b6c9-29958fb0f078) and the JPMorgan Chase Software Engineering job simulation (Forage)
+- **Discord:** `diwasupadhyay`
 
 <h2 align="center">Publication</h2>
 
@@ -41,30 +40,51 @@ I'm a final-year B.Tech student in Computer Science and Engineering at NIIT Univ
 
 <h2 align="center">Tech stack</h2>
 
-<div align="center">
-<table>
-<tr>
-<td><b>Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=py%2Cjava%2Cjs%2Cts%2Crust&theme=dark" height="44" alt="Python, Java, JavaScript, TypeScript, Rust"></td>
-</tr>
-<tr>
-<td><b>Frontend</b></td>
-<td><img src="https://skillicons.dev/icons?i=react%2Cnextjs%2Csvelte%2Ctauri%2Chtml%2Ccss%2Ctailwind&theme=dark" height="44" alt="React, Next.js, Svelte, Tauri, HTML5, CSS3, Tailwind CSS"></td>
-</tr>
-<tr>
-<td><b>Backend and databases</b></td>
-<td><img src="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cfastapi%2Cmongodb%2Cmysql&theme=dark" height="44" alt="Node.js, Express.js, FastAPI, MongoDB, MySQL"></td>
-</tr>
-<tr>
-<td><b>Big Data and ML</b></td>
-<td><img src="https://skillicons.dev/icons?i=sklearn&theme=dark" height="44" alt="scikit-learn"><br>Apache Spark, Hadoop, Hive, pandas, NumPy</td>
-</tr>
-<tr>
-<td><b>DevOps and tools</b></td>
-<td><img src="https://skillicons.dev/icons?i=docker%2Ckubernetes%2Cjenkins%2Cgit%2Cgithub%2Cvscode%2Cpostman&theme=dark" height="44" alt="Docker, Kubernetes, Jenkins, Git, GitHub, VS Code, Postman"></td>
-</tr>
-</table>
-</div>
+<p align="center"><b>Languages</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py" width="44" height="44" alt="Python" title="Python">
+  <img src="https://skillicons.dev/icons?i=java" width="44" height="44" alt="Java" title="Java">
+  <img src="https://skillicons.dev/icons?i=js" width="44" height="44" alt="JavaScript" title="JavaScript">
+  <img src="https://skillicons.dev/icons?i=ts" width="44" height="44" alt="TypeScript" title="TypeScript">
+  <img src="https://skillicons.dev/icons?i=rust" width="44" height="44" alt="Rust" title="Rust">
+</p>
+
+<p align="center"><b>Frontend and desktop</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react" width="44" height="44" alt="React" title="React">
+  <img src="https://skillicons.dev/icons?i=nextjs" width="44" height="44" alt="Next.js" title="Next.js">
+  <img src="https://skillicons.dev/icons?i=svelte" width="44" height="44" alt="Svelte" title="Svelte">
+  <img src="https://skillicons.dev/icons?i=tauri" width="44" height="44" alt="Tauri" title="Tauri">
+  <img src="https://skillicons.dev/icons?i=html" width="44" height="44" alt="HTML5" title="HTML5">
+  <img src="https://skillicons.dev/icons?i=css" width="44" height="44" alt="CSS3" title="CSS3">
+  <img src="https://skillicons.dev/icons?i=tailwind" width="44" height="44" alt="Tailwind CSS" title="Tailwind CSS">
+</p>
+
+<p align="center"><b>Backend and databases</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs" width="44" height="44" alt="Node.js" title="Node.js">
+  <img src="https://skillicons.dev/icons?i=express" width="44" height="44" alt="Express.js" title="Express.js">
+  <img src="https://skillicons.dev/icons?i=fastapi" width="44" height="44" alt="FastAPI" title="FastAPI">
+  <img src="https://skillicons.dev/icons?i=mongodb" width="44" height="44" alt="MongoDB" title="MongoDB">
+  <img src="https://skillicons.dev/icons?i=mysql" width="44" height="44" alt="MySQL" title="MySQL">
+</p>
+
+<p align="center"><b>Big Data and ML</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=sklearn" width="44" height="44" alt="scikit-learn" title="scikit-learn">
+</p>
+<p align="center">Apache Spark, Hadoop, Hive, pandas, NumPy</p>
+
+<p align="center"><b>DevOps and tools</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker" width="44" height="44" alt="Docker" title="Docker">
+  <img src="https://skillicons.dev/icons?i=kubernetes" width="44" height="44" alt="Kubernetes" title="Kubernetes">
+  <img src="https://skillicons.dev/icons?i=jenkins" width="44" height="44" alt="Jenkins" title="Jenkins">
+  <img src="https://skillicons.dev/icons?i=git" width="44" height="44" alt="Git" title="Git">
+  <img src="https://skillicons.dev/icons?i=github" width="44" height="44" alt="GitHub" title="GitHub">
+  <img src="https://skillicons.dev/icons?i=vscode" width="44" height="44" alt="VS Code" title="VS Code">
+  <img src="https://skillicons.dev/icons?i=postman" width="44" height="44" alt="Postman" title="Postman">
+</p>
 
 <h2 align="center">GitHub activity</h2>
 
