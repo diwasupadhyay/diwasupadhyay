@@ -9,8 +9,6 @@
   <a href="mailto:diwasupadhyay15@gmail.com"><img src="assets/button-email.svg" width="180" alt="Email"></a>
 </p>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
-
 <h2 align="center">About me</h2>
 
 I'm a final-year B.Tech student in Computer Science and Engineering at NIIT University (2023 to 2027), specialising in Big Data. I'm curious about how large systems are built, and I enjoy working across the stack, from backend APIs and datasets to the screens people use. I care about readable code, systems that scale, and learning something new with every project.
@@ -18,21 +16,6 @@ I'm a final-year B.Tech student in Computer Science and Engineering at NIIT Univ
 - **Leadership:** Design Head for ingeNUity 2026, the NIIT University fest
 - **Certifications:** [Google Cloud Computing Foundations](https://www.skills.google/public_profiles/57c51b0f-478b-46ed-b6c9-29958fb0f078) and the JPMorgan Chase Software Engineering job simulation (Forage)
 - **Discord:** `diwasupadhyay`
-
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
-
-<h2 align="center">Publication</h2>
-
-<p align="center">
-  <a href="https://ieeexplore.ieee.org/document/11613911">
-    <picture>
-      <source media="(max-width: 600px)" srcset="assets/publication-narrow.svg">
-      <img src="assets/publication.svg" width="790" alt="Publication: Real-Time Anomaly Detection in IoT Networks Using Deep Learning Models and Large Language Models, IEEE ICSigSys 2026">
-    </picture>
-  </a>
-</p>
-
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 <h2 align="center">Projects</h2>
 
@@ -43,7 +26,11 @@ I'm a final-year B.Tech student in Computer Science and Engineering at NIIT Univ
   <a href="https://github.com/diwasupadhyay/test-crop-project-new"><img src="assets/card-crop-price.svg" width="390" alt="Crop Price Predictor: machine learning web app"></a>
 </p>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+<h2 align="center">Publication</h2>
+
+<p align="center">
+  <a href="https://ieeexplore.ieee.org/document/11613911"><img src="assets/publication.svg" width="390" alt="Publication: Real-Time Anomaly Detection in IoT Networks Using Deep Learning Models and Large Language Models, IEEE ICSigSys 2026"></a>
+</p>
 
 <h2 align="center">Tech stack</h2>
 
@@ -96,8 +83,6 @@ I'm a final-year B.Tech student in Computer Science and Engineering at NIIT Univ
   <img src="assets/tool-vscode.svg" height="46" alt="VS Code">
   <img src="assets/tool-postman.svg" height="46" alt="Postman">
 </p>
-
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 <h2 align="center">GitHub activity</h2>
 
