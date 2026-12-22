@@ -5,14 +5,14 @@ from xml.dom.minidom import parseString
 OUT = Path(__file__).parent
 FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif"
 THEMES = {
-    "dark": dict(bg="#141417", panel="#1f1f23", field="#2a2a2f", ink="#f5f5f7", mute="#a1a1a8",
-                 line="#34343a", key="#2a2a2f", edge="#47474f", accent="#ffd60a", mark="#ffd60a"),
+    "dark": dict(bg="#161b22", panel="#1f242d", field="#2a303a", ink="#f5f5f7", mute="#a1a1a8",
+                 line="#30363d", key="#2a2a2f", edge="#47474f", accent="#ffd60a", mark="#ffd60a"),
     "light": dict(bg="#f4f4f6", panel="#ffffff", field="#f0f0f3", ink="#17171a", mute="#5f5f68",
                   line="#dcdce2", key="#ffffff", edge="#c4c4cc", accent="#ffd60a", mark="#8a6d00"),
 }
 SHIPPED = [("Quick Meeting Notes", "Windows and macOS"),
            ("LazySkip", "Chrome Web Store"),
-           ("Wingent", "AI desktop agent")]
+           ("Wingent", "Experimental AI agent")]
 
 
 def svg(w, h, t, label, body, css=""):
@@ -21,7 +21,7 @@ def svg(w, h, t, label, body, css=""):
 {css}
 @media (prefers-reduced-motion: reduce) {{ * {{ animation: none !important }} }}
 </style>
-<rect width="{w}" height="{h}" rx="24" fill="{t['bg']}"/>
+<rect width="{w}" height="{h}" rx="24" fill="{t['bg']}" stroke="{t['line']}"/>
 {body}
 </svg>
 """
@@ -44,7 +44,7 @@ def keys(x, y, t):
 def panel(x, y, w, t):
     out = [f'<g class="panel"><rect x="{x}" y="{y}" width="{w}" height="340" rx="20" fill="{t["panel"]}" stroke="{t["line"]}"/>',
            f'<circle cx="{x+28}" cy="{y+30}" r="7" fill="#ff5f57"/>',
-           text(x + w / 2, y + 37, "What I have shipped", 19, t["ink"], 600, 'text-anchor="middle"')]
+           text(x + w / 2, y + 37, "What I am building", 19, t["ink"], 600, 'text-anchor="middle"')]
     for i, (name, where) in enumerate(SHIPPED):
         ry = y + 62 + i * 70
         out.append(f'<g class="row r{i}"><rect x="{x+16}" y="{ry}" width="{w-32}" height="60" rx="12" fill="{t["field"]}"/>'
@@ -70,7 +70,7 @@ CSS = """
 @keyframes blink { 50% { opacity: 0 } }
 """
 LABEL = ("Diwas Upadhyay. I build small apps that do the boring part for you. "
-         "Shipped: Quick Meeting Notes, LazySkip, Wingent.")
+         "Building: Quick Meeting Notes, LazySkip, Wingent.")
 
 
 def hero(t, narrow):
@@ -83,7 +83,8 @@ def hero(t, narrow):
         y += 44
     body.append(text(56, y + 10, "Final-year CS student, Big Data, at NIIT University", 20, t["mute"]))
     body.append(keys(56, 340 if narrow else 320, t))
-    body.append(panel(56, 440, 488, t) if narrow else panel(680, 50, 470, t))
+    body.append(text(56, 424 if narrow else 408, "The shortcut that opens Quick Meeting Notes", 16, t["mute"]))
+    body.append(panel(56, 456, 488, t) if narrow else panel(680, 50, 470, t))
     return svg(w, h, t, LABEL, "".join(body), CSS)
 
 

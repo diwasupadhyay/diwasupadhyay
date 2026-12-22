@@ -7,15 +7,16 @@
   <img src="assets/hero-dark.svg" width="100%" alt="Diwas Upadhyay. I build small apps that do the boring part for you.">
 </picture>
 </a>
+<br>
 
 <p align="center">
   <a href="https://diwas.tech"><img src="https://img.shields.io/badge/Portfolio-diwas.tech-ffd60a?style=for-the-badge&labelColor=1f1f23" alt="Portfolio: diwas.tech"></a>
   <a href="https://www.linkedin.com/in/diwasupadhyay"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&labelColor=1f1f23" alt="LinkedIn"></a>
   <a href="mailto:diwasupadhyay15@gmail.com"><img src="https://img.shields.io/badge/Email-say_hello-EA4335?style=for-the-badge&labelColor=1f1f23&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://discord.com/users/diwasupadhyay"><img src="https://img.shields.io/badge/Discord-diwasupadhyay-5865F2?style=for-the-badge&labelColor=1f1f23&logo=discord&logoColor=white" alt="Discord"></a>
+  <img src="https://img.shields.io/badge/Discord-diwasupadhyay-5865F2?style=for-the-badge&labelColor=1f1f23&logo=discord&logoColor=white" alt="Discord">
 </p>
 
-I'm a final-year computer science student at NIIT University, specialising in Big Data. I like noticing a small, annoying thing and building the app that gets rid of it. I work from the interface down to the backend and the data behind it.
+I'm a final-year computer science student at NIIT University, specialising in Big Data. I like noticing a small, annoying thing and building the app that gets rid of it. I build the whole thing: interface, backend and data.
 
 ## Quick Meeting Notes
 
@@ -31,9 +32,9 @@ I'm a final-year computer science student at NIIT University, specialising in Bi
 
 **Sit back. It skips the boring parts for you.** A Chrome extension for Netflix and Prime Video that skips intros and recaps, plays the next episode, and gets you through ads. It collects no data.
 
-<p align="center">
-  <a href="https://chromewebstore.google.com/detail/lazyskip/ilaeamkehaknfolckfppekhiokfogjmj"><img src="assets/lazyskip.png" width="300" alt="The LazySkip popup with switches for intros, recaps, next episode and ads"></a>
-</p>
+<a href="https://chromewebstore.google.com/detail/lazyskip/ilaeamkehaknfolckfppekhiokfogjmj">
+  <img src="assets/lazyskip-banner.png" width="100%" alt="LazySkip: skip the intro and keep watching, with its popup of switches">
+</a>
 
 [**Add to Chrome**](https://chromewebstore.google.com/detail/lazyskip/ilaeamkehaknfolckfppekhiokfogjmj) &nbsp; [Code](https://github.com/diwasupadhyay/LazySkip)
 
@@ -55,7 +56,7 @@ I'm a final-year computer science student at NIIT University, specialising in Bi
 
 | Project | What it does | Made with |
 | :-- | :-- | :-- |
-| [**Crop Price Predictor**](https://croppriceprediction.app) ([code](https://github.com/diwasupadhyay/crop-price-prediction)) | A live web app that predicts crop prices | Random Forest, React, Node.js, MongoDB, Docker, Jenkins |
+| [**Crop Price Predictor**](https://croppriceprediction.app) ([code](https://github.com/diwasupadhyay/test-crop-project-new)) | A live web app that predicts crop market prices to help farmers decide when to sell | Random Forest, React, Node.js, MongoDB, Docker, Jenkins |
 | [**IoT Anomaly Shield**](https://github.com/diwasupadhyay/rnd-project-iot-anomaly-detection-simulation) | Spots DDoS and botnet traffic in real time and explains each incident with an LLM | CNN-LSTM, PyTorch, Streamlit |
 | [**ScreenIOS**](https://github.com/diwasupadhyay/screenios) | Shows your iPhone's screen on Windows 11 over USB | Rust, FFmpeg, Direct3D 11 |
 
@@ -77,14 +78,14 @@ My research paper, *Real-Time Anomaly Detection in IoT Networks Using Deep Learn
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=diwasupadhyay&hide_current_streak=true&disable_animations=true&hide_border=true&card_width=400&background=141417&ring=ffd60a&fire=ffd60a&sideNums=f5f5f7&sideLabels=a1a1a8&dates=a1a1a8&stroke=34343a">
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=diwasupadhyay&hide_current_streak=true&disable_animations=true&hide_border=true&card_width=400&background=f4f4f6&ring=8a6d00&fire=8a6d00&sideNums=17171a&sideLabels=5f5f68&dates=5f5f68&stroke=dcdce2">
-  <img src="https://streak-stats.demolab.com/?user=diwasupadhyay&hide_current_streak=true&disable_animations=true&hide_border=true&card_width=400&background=141417&ring=ffd60a&fire=ffd60a&sideNums=f5f5f7&sideLabels=a1a1a8&dates=a1a1a8&stroke=34343a" width="400" alt="Total contributions and longest streak">
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=diwasupadhyay&hide_current_streak=true&disable_animations=true&hide_border=true&card_width=400&card_height=165&background=161b22&ring=ffd60a&fire=ffd60a&sideNums=f5f5f7&sideLabels=a1a1a8&dates=a1a1a8&stroke=34343a">
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=diwasupadhyay&hide_current_streak=true&disable_animations=true&hide_border=true&card_width=400&card_height=165&background=f4f4f6&ring=8a6d00&fire=8a6d00&sideNums=17171a&sideLabels=5f5f68&dates=5f5f68&stroke=dcdce2">
+  <img src="https://streak-stats.demolab.com/?user=diwasupadhyay&hide_current_streak=true&disable_animations=true&hide_border=true&card_width=400&card_height=165&background=161b22&ring=ffd60a&fire=ffd60a&sideNums=f5f5f7&sideLabels=a1a1a8&dates=a1a1a8&stroke=34343a" width="400" alt="Total contributions and longest streak">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=diwasupadhyay&layout=compact&langs_count=6&hide_border=true&disable_animations=true&bg_color=141417&title_color=ffd60a&text_color=f5f5f7&card_width=400">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=diwasupadhyay&layout=compact&langs_count=6&hide_border=true&disable_animations=true&bg_color=f4f4f6&title_color=8a6d00&text_color=17171a&card_width=400">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=diwasupadhyay&layout=compact&langs_count=6&hide_border=true&disable_animations=true&bg_color=141417&title_color=ffd60a&text_color=f5f5f7&card_width=400" width="400" alt="Most used languages">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=diwasupadhyay&layout=compact&langs_count=6&hide_border=true&disable_animations=true&bg_color=161b22&title_color=ffd60a&text_color=f5f5f7&card_width=400&card_height=165">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=diwasupadhyay&layout=compact&langs_count=6&hide_border=true&disable_animations=true&bg_color=f4f4f6&title_color=8a6d00&text_color=17171a&card_width=400&card_height=165">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=diwasupadhyay&layout=compact&langs_count=6&hide_border=true&disable_animations=true&bg_color=161b22&title_color=ffd60a&text_color=f5f5f7&card_width=400&card_height=165" width="400" alt="Most used languages">
 </picture>
 </p>
 
