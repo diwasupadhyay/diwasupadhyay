@@ -13,9 +13,6 @@
 
 I'm a final-year B.Tech student in Computer Science and Engineering at NIIT University (2023 to 2027), specialising in Big Data. I'm curious about how large systems are built, and I enjoy working across the stack, from backend APIs and datasets to the screens people use. I care about readable code, systems that scale, and learning something new with every project.
 
-- **Leadership:** Design Head for ingeNUity 2026, the NIIT University fest
-- **Certifications:** [Google Cloud Computing Foundations](https://www.skills.google/public_profiles/57c51b0f-478b-46ed-b6c9-29958fb0f078) and the JPMorgan Chase Software Engineering job simulation (Forage)
-- **Discord:** `diwasupadhyay`
 
 <h2 align="center">Projects</h2>
 
